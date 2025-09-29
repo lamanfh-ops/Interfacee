@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\user\\desktop\\interface\\consoleapp2\\consoleapp2\\iemployeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\iemployeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\user\\desktop\\interface\\consoleapp2\\consoleapp2\\employeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\employeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\user\\desktop\\interface\\consoleapp2\\consoleapp2\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\user\\desktop\\interface\\consoleapp2\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C076E51E-AE5E-452E-B9D4-BCD02A09AC81}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IEmployeService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\IEmployeService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\IEmployeService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\IEmployeService.cs",
+              "RelativeToolTip": "ConsoleApp2\\IEmployeService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA1wA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:40:58.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\EmployeService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\EmployeService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\EmployeService.cs",
+              "RelativeToolTip": "ConsoleApp2\\EmployeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:40:32.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Employee.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\Employee.cs",
+              "RelativeToolTip": "ConsoleApp2\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:40:05.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\interface\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeToolTip": "ConsoleApp2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:39:14.766Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
